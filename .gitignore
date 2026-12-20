@@ -1,0 +1,14 @@
+# Raw data (too large for GitHub; IMDb data is licensed for non-commercial use, not redistribution)
+data/
+
+# macOS
+.DS_Store
+
+# Jupyter / Python
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Editors
+.vscode/
